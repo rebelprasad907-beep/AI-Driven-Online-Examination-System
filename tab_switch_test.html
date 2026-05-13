@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Online Exam</title>
+    <script>
+        let tabSwitchCount = 0;
+
+        document.addEventListener("visibilitychange", function () {
+            if (document.hidden) {
+                tabSwitchCount++;
+                alert(
+                    "⚠ Warning! Tab switching detected.\n" +
+                    "Count: " + tabSwitchCount
+                );
+                console.log("Tab switched:", tabSwitchCount);
+            }
+        });
+    </script>
+</head>
+
+<body>
+    <h1>Secure Online Examination</h1>
+    <p>Do not switch tabs or minimize the window.</p>
+</body>
+</html>
